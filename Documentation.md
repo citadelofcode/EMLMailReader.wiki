@@ -1,5 +1,3 @@
-# Documentation
-
 This section showcases the key classes employed in the library for handling an EML file and storing the information extracted from it.
 
 | **Class Name**                            | **Purpose in library**                                                                             |
