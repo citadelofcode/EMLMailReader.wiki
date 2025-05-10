@@ -7,7 +7,7 @@ The static methods exposed by the `Logger` class are listed below.
 | **Name**                                | **Description**                                                        |
 | --------------------------------------- | ---------------------------------------------------------------------- |
 | [set_configuration](#set_configuration) | Sets the configuration options necessary to enable logging.            |
-| [log_entry](log_entry)                  | Logs a message to the console or to the log file as per configuration. |
+| [log_entry](#log_entry)                  | Logs a message to the console or to the log file as per configuration. |
 
 ### set_configuration
 
