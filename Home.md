@@ -100,4 +100,4 @@ Once this code is executed successfully with a valid EML file for `COMPLETE_EML_
 
 `EMLMailReader` library exposes multiple classes and exceptions to effectively parse and represent the information contained in an EML file. Click the link given below to learn the list of classes exposed, when and where they can be used during EML processing.
 
-**Link to Documentation** - [https://github.com/citadelofcode/EMLMailReader/wiki/Documentation](https://github.com/citadelofcode/EMLMailReader/wiki/Documentation)
+[Documentation](Documentation)
