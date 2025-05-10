@@ -57,3 +57,12 @@ This method saves all the attachments in the email to the given directory. It ac
 ### Return type
 
 This method does not return a value. In case of any issues, it throws an error.
+
+### Example
+
+```python
+emlPath: string = 'path_to_eml_file'
+reader = MailReader()
+message = reader.get_email(emlPath)
+message.save_attachments("/target/folder/path")
+```
