@@ -15,7 +15,7 @@ This method sets the configuration necessary to enable the generation of logs du
 
 #### Arguments
 
-- **logging_mode** - Denotes the type of logger to be created - `Console`, `File` or `None`. This is a value of type [LoggingMode](CustomEnumerations#LoggingMode).
+- **logging_mode** - Denotes the type of logger to be created - `Console`, `File` or `None`. This is a value of type [LoggingMode](Custom-Enumerations#LoggingMode).
 - **target_folder** - The directory where the generated log file must be saved. This parameter is required only when the logging mode is `File`. In other case, it has to be an empty string. 
 
 #### Return type
@@ -39,7 +39,7 @@ This method logs the given message to the logger created during the processing o
 #### Arguments
 
 - **message** - Message to be logged. This is a value of type `string`.
-- **logging_level** - Type of message being logged. It is of type [LoggingLevel](CustomEnumerations#LoggingLevel).
+- **logging_level** - Type of message being logged. It is of type [LoggingLevel](Custom-Enumerations#LoggingLevel).
 
 #### Return type
 
